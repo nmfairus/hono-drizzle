@@ -1,0 +1,15 @@
+###
+GET http://localhost:3000
+
+###
+GET http://localhost:3000/users
+
+### insert user
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "age": 30,
+  "email": "john@example.com"
+}
